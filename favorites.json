@@ -1,0 +1,10 @@
+{
+  "octocat": {
+    "username": "octocat",
+    "name": "The Octocat",
+    "followers": 1234,
+    "repos": 8,
+    "avatar_url": "https://avatars.githubusercontent.com/u/583231?v=4",
+    "added_date": "2024-01-15 14:30:25"
+  }
+}
